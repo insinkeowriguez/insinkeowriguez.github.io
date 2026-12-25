@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖v心log官网_糖v心log官方入口_糖v心log动态</title>
+<meta name="description" content="糖v心log官网是糖V心甜味生活影像日志的官方站点，提供栏目导航、最新动态、作品合集与官方联系入口，适配手机与电脑浏览。">
+<meta name="keywords" content="糖v心log官网,糖v心log,糖V心,甜味生活影像日志,甜品探店,城市漫游,手作记录">
+<meta name="theme-color" content="#D6456E">
+<link rel="canonical" href="https://www.tangvxinlog.com/">
+<meta property="og:title" content="糖v心log官网_糖v心log官方入口_糖v心log动态">
+<meta property="og:description" content="糖v心log官网是糖V心甜味生活影像日志的官方站点，提供栏目导航、最新动态、作品合集与官方联系入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --rose:#D6456E;
+  --rose-deep:#B0355A;
+  --indigo:#4C57A6;
+  --ink:#262A47;
+  --body:#3C4060;
+  --muted:#6E7391;
+  --line:#E3E5F0;
+  --bg:#F5F6FA;
+  --tint:#FFF1F5;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(38,42,71,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto}
+a{color:var(--rose-deep)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+.wrap{width:min(1120px,100% - 2.5rem);margin:0 auto}
+section[id],main[id]{scroll-margin-top:86px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px;flex-wrap:wrap}
+.logo{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);text-decoration:none;
+}
+.logo::before{content:"";width:.68rem;height:.68rem;border-radius:50%;background:var(--rose);box-shadow:0 0 0 .22rem rgba(214,69,110,.16)}
+.menu-toggle{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.45rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  font:inherit;font-size:.9rem;cursor:pointer;
+}
+.menu-toggle:hover{border-color:var(--rose);color:var(--rose-deep)}
+.nav{
+  display:none;position:absolute;left:0;right:0;top:68px;
+  background:#fff;border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow);padding:.6rem 1.25rem 1rem;
+}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.nav a{
+  display:block;padding:.7rem .7rem;border-radius:10px;
+  color:var(--body);text-decoration:none;font-size:.95rem;transition:background .18s,color .18s;
+}
+.nav a:hover{background:var(--tint);color:var(--rose-deep)}
+
+/* hero */
+.hero{
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+  background:linear-gradient(165deg,#FFF1F5 0%,#F5F6FA 62%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+.eyebrow{
+  margin:0 0 .6rem;font-size:.82rem;font-weight:700;letter-spacing:.16em;
+  color:var(--rose-deep);text-transform:uppercase;
+}
+.hero h1{
+  margin:0 0 1rem;
+  font-size:clamp(2rem,5.4vw,3.1rem);
+  line-height:1.2;color:var(--ink);letter-spacing:-.01em;
+}
+.lead{margin:0;font-size:clamp(.96rem,1.4vw,1.08rem);color:var(--body);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.72rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font:inherit;font-size:.95rem;font-weight:600;text-decoration:none;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn.primary{background:var(--rose);color:#fff;box-shadow:0 10px 22px rgba(214,69,110,.28)}
+.btn.primary:hover{background:var(--rose-deep);transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--rose-deep);border-color:rgba(214,69,110,.36)}
+.btn.ghost:hover{background:var(--tint);transform:translateY(-2px)}
+.hero-stats{list-style:none;display:flex;flex-wrap:wrap;gap:1.6rem;margin:1.9rem 0 0;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--rose-deep);line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--muted)}
+.hero-media{
+  margin:0;position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);background:#fff;
+}
+.hero-media img{display:block;width:100%;height:auto}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.75rem 1rem;
+  font-size:.8rem;color:#fff;
+  background:linear-gradient(to top,rgba(38,42,71,.8),rgba(38,42,71,0));
+}
+
+/* sections */
+.section{padding:clamp(2.7rem,5.4vw,4.5rem) 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{
+  margin:0 0 .7rem;font-size:clamp(1.55rem,3.4vw,2.25rem);
+  color:var(--ink);line-height:1.25;
+}
+.section-lead{margin:0;color:var(--muted);font-size:.98rem}
+
+/* about */
+.about-grid{display:grid;gap:2.2rem;grid-template-columns:1fr}
+.about-text p{margin:0 0 1rem;font-size:.98rem}
+.about-text p:last-child{margin-bottom:0}
+.about-points{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.about-points li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.about-points li:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(214,69,110,.35)}
+.about-points h3{margin:0 0 .3rem;font-size:1rem;color:var(--rose-deep)}
+.about-points p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* filter */
+.filter-bar{display:flex;flex-direction:column;gap:1rem;margin-bottom:1.7rem}
+.search-wrap{display:block}
+.search-wrap input{
+  width:100%;padding:.72rem 1.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  font:inherit;font-size:.93rem;transition:border-color .18s,box-shadow .18s;
+}
+.search-wrap input::placeholder{color:#9AA0BC}
+.search-wrap input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(214,69,110,.15);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.44rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--body);font:inherit;font-size:.87rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--rose);color:var(--rose-deep)}
+.chip.active{background:var(--rose);border-color:var(--rose);color:#fff}
+
+/* cards */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(214,69,110,.35)}
+.card.hide{display:none}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#EDEFF5}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.055)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.04em;
+  color:var(--rose-deep);background:var(--tint);border-radius:999px;padding:.2rem .7rem;
+}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink);line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.save-btn{
+  margin-top:auto;align-self:flex-start;
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);font:inherit;font-size:.84rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.save-btn:hover{border-color:var(--rose);color:var(--rose-deep)}
+.save-btn.saved{background:var(--tint);border-color:rgba(214,69,110,.42);color:var(--rose-deep)}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:14px;
+  padding:1.5rem 1.2rem;font-size:.93rem;
+}
+.empty-tip.show{display:block}
+
+/* news */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:1.1rem 1.2rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
+.badge{background:var(--tint);color:var(--rose-deep);border-radius:999px;padding:.1rem .65rem;font-weight:700}
+.news-item h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--ink);line-height:1.4}
+.news-item p{margin:0;font-size:.93rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;margin-top:.8rem;
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);font:inherit;font-size:.85rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.like-btn:hover{border-color:var(--rose);color:var(--rose-deep);transform:translateY(-2px)}
+.like-btn.liked{background:var(--tint);border-color:rgba(214,69,110,.42);color:var(--rose-deep)}
+.like-btn .num{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* faq */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;background:none;border:0;cursor:pointer;text-align:left;
+  font:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  transition:background .18s;
+}
+.faq-q:hover{background:var(--tint)}
+.faq-icon{flex:none;font-size:1.15rem;line-height:1;color:var(--rose);transition:transform .25s ease}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;font-size:.94rem;color:var(--muted)}
+
+/* contact */
+.contact-grid{display:grid;gap:2.2rem;grid-template-columns:1fr}
+.contact-grid h2{margin:0 0 .8rem;font-size:clamp(1.55rem,3.4vw,2.25rem);color:var(--ink);line-height:1.25}
+.contact-grid > div > p{margin:0 0 1.2rem;font-size:.98rem}
+.contact-list{list-style:none;margin:0 0 1.4rem;padding:0;display:grid;gap:.6rem}
+.contact-list li{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline;
+  font-size:.93rem;padding:.7rem .95rem;background:#fff;
+  border:1px solid var(--line);border-radius:12px;
+}
+.contact-list span{color:var(--muted);font-size:.86rem;min-width:5.5rem}
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:var(--shadow);
+}
+.subscribe h3{margin:0 0 1rem;font-size:1.1rem;color:var(--ink)}
+.subscribe label{display:block;font-size:.86rem;color:var(--muted);margin-bottom:.4rem}
+.subscribe input{
+  width:100%;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font:inherit;font-size:.94rem;margin-bottom:.9rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+.subscribe input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(214,69,110,.15);outline:none}
+.subscribe .btn{width:100%}
+.form-note{margin:.9rem 0 0;font-size:.82rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:var(--ink);color:#D7DAEA;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-inner{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.footer-logo{margin:0 0 .5rem;font-size:1.1rem;font-weight:800;color:#fff;letter-spacing:.02em}
+.site-footer p{margin:0;font-size:.9rem;color:#AEB4D2;max-width:34em}
+.footer-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.footer-nav a{color:#D7DAEA;text-decoration:none;font-size:.9rem;padding:.15rem 0;border-bottom:1px solid transparent;transition:color .18s,border-color .18s}
+.footer-nav a:hover{color:#fff;border-color:var(--rose)}
+.copyright{margin:1.8rem 0 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;color:#8E95B8}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--rose);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;box-shadow:0 10px 24px rgba(214,69,110,.35);
+  transition:opacity .25s ease,transform .25s ease,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--rose-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:5.4rem;z-index:80;
+  transform:translate(-50%,1rem);
+  background:var(--ink);color:#fff;font-size:.88rem;
+  padding:.68rem 1.25rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:opacity .26s ease,transform .26s ease;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (min-width:768px){
+  .menu-toggle{display:none}
+  .nav{
+    display:block;position:static;background:transparent;border:0;
+    box-shadow:none;padding:0;
+  }
+  .nav ul{flex-direction:row;gap:.25rem}
+  .nav a{padding:.5rem .85rem;border-radius:999px}
+  .filter-bar{flex-direction:row;align-items:center;justify-content:space-between}
+  .search-wrap{flex:1 1 320px;max-width:420px}
+  .footer-inner{grid-template-columns:1.3fr .7fr;align-items:start}
+}
+@media (min-width:640px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:3rem}
+  .about-grid{grid-template-columns:1.12fr .88fr;gap:3rem}
+  .contact-grid{grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+}
+@media (min-width:1024px){
+  .card-grid{grid-template-columns:repeat(3,1fr)}
+  .news-list{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="糖v心log官网首页">糖v心log</a>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌</a></li>
+        <li><a href="#columns">栏目</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">甜味生活影像日志</p>
+        <h1>糖v心log官网</h1>
+        <p class="lead">这里是糖v心log的官方站点。我们用镜头与手写笔记，记录烘焙、甜品店探访、城市慢行和手作物件，把寻常日子里的小甜味，一期一期收进一本会长大的日志里。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#columns">查看内容栏目</a>
+          <a class="btn ghost" href="#contact">订阅更新</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>128</strong><span>期影像日志</span></li>
+          <li><strong>4</strong><span>个常驻栏目</span></li>
+          <li><strong>5.6万</strong><span>位长期读者</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/tangvxin-hero/900/700" alt="糖v心log在窗边拍摄的甜品与摊开的手写日志本" width="900" height="700">
+        <figcaption>糖v心log · 第 128 期拍摄现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">品牌</p>
+        <h2>关于糖v心log</h2>
+        <p class="section-lead">“糖”是味道，“心”是心情，“log”是记录。三者叠在一起，就是我们一直在做的事。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>糖v心log 最早只是一个装着糖纸的小铁盒。后来铁盒变成了硬盘，硬盘里塞满了甜品店柜台的角度、烤盘上嘶嘶作响的黄油、清晨还没开灯的街道。我们把这段过程叫做“糖v心log”——先让甜味变成心情，再把心情写成日志。</p>
+          <p>每一期内容都由我们自己完成：选题、拍摄、剪辑、配文与字幕。不追热门风口，只把镜头对准眼前好看、吃得出、也留得住的东西。一份甜点是否值得推荐，我们只看三个标准：材料诚实、味道稳定、老板愿意聊两句。</p>
+          <p>目前糖v心log 由三位常驻作者共同维护，栏目固定在每周三与周六更新；节令特辑、年度合集和线下小课会通过官网动态提前公告。</p>
+        </div>
+        <ul class="about-points">
+          <li>
+            <h3>内容立场</h3>
+            <p>不做夸张测评，不接与甜味无关的推广，只写下愿意再回访的店、配方与街角。</p>
+          </li>
+          <li>
+            <h3>制作方式</h3>
+            <p>自然光拍摄、现场收音，剪辑保留环境噪音，让日志听起来像真的在发生。</p>
+          </li>
+          <li>
+            <h3>更新节奏</h3>
+            <p>每周三、周六各一期，全年不少于 100 期，节令特辑不定期加更。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">栏目</p>
+        <h2>糖v心log的内容栏目</h2>
+        <p class="section-lead">四个常驻栏目，覆盖探店、漫游、手作与影像日常。可以用关键词搜索，也可以按标签筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-wrap" for="searchInput">
+          <span class="sr-only">搜索栏目或关键词</span>
+          <input id="searchInput" type="search" placeholder="搜索栏目或关键词，例如：探店、手作、漫游">
+        </label>
+        <div class="chips" role="group" aria-label="栏目标签筛选">
+          <button class="chip active" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="甜品探店" aria-pressed="false">甜品探店</button>
+          <button class="chip" type="button" data-tag="城市漫游" aria-pressed="false">城市漫游</button>
+          <button class="chip" type="button" data-tag="手作记录" aria-pressed="false">手作记录</button>
+          <button class="chip" type="button" data-tag="影像日常" aria-pressed="false">影像日常</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="甜品探店" data-keywords="甜品 探店 老店 蛋糕 双皮奶 下午茶 手记">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangvxin-c1/640/400" alt="糖v心log在一家老甜品店柜台前拍摄的双皮奶与蛋糕" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">甜品探店</span>
+            <h3>甜品探店手记</h3>
+            <p>每到一座城市，先找开了十年以上的老甜品店，坐满一小时的柜台，问一句“今天卖得最快的是哪一款”。</p>
+            <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市漫游" data-keywords="城市 漫游 街道 招牌 门把手 散步 街拍">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangvxin-c2/640/400" alt="糖v心log拍摄的旧街招牌与甜品盒街景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">城市漫游</span>
+            <h3>城市慢行十分钟</h3>
+            <p>一条街走十分钟，只拍三样东西：褪色的招牌、门把手，以及路人手里拎着的那只甜品盒。</p>
+            <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手作记录" data-keywords="手作 糖纸 册子 剪贴 记录 手工">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangvxin-c3/640/400" alt="糖v心log整理的糖纸贴册与手写甜度评分笔记" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">手作记录</span>
+            <h3>手作糖纸册</h3>
+            <p>把吃完的糖纸压平、编号、贴进册子，旁边写下当天的天气、心情和一份甜度评分。</p>
+            <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影像日常" data-keywords="深夜 影像 厨房 相机 日常 vlog">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangvxin-c4/640/400" alt="糖v心log深夜厨房里的相机与半块黄油曲奇" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">影像日常</span>
+            <h3>深夜影像日常</h3>
+            <p>凌晨的厨房、还没收进包里的相机、桌角半块黄油曲奇——这些没人看的画面，构成了我们的影像日常。</p>
+            <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手作记录" data-keywords="烘焙 实验室 配方 曲奇 温度 烤盘">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangvxin-c5/640/400" alt="糖v心log周末烘焙实验室里的曲奇烤盘与温度记录表" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">手作记录</span>
+            <h3>周末烘焙实验室</h3>
+            <p>一份配方改三次：记录温度、湿度与失败原因，直到饼干边缘出现那一圈焦糖色的脆边。</p>
+            <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市漫游" data-keywords="城市之外 县城 甜品铺 旅行 高铁 本地人">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangvxin-c6/640/400" alt="糖v心log拍摄的县城甜品铺门口与排队人群" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">城市漫游</span>
+            <h3>城市之外的甜</h3>
+            <p>高铁两小时能到的县城甜品铺，和本地人一起挤在下午四点的柜台前，吃一份加了芋圆的甜水。</p>
+            <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到栏目，换个关键词试试，或点击“全部”查看所有内容。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">动态</p>
+        <h2>糖v心log最新动态</h2>
+        <p class="section-lead">新期上线、年度合集与线下活动，都会先在这里公布，点击点赞可以留下你的记号。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <div class="news-meta"><time datetime="2026-12-20">2026-12-20</time><span class="badge">新期上线</span></div>
+          <h3>第 128 期《冬天的第一锅焦糖》</h3>
+          <p>从白砂糖到大火色的十一分钟，我们把焦糖的完整过程、两次翻车的原因，以及一份可以照做的温度表都留在了这一期里。</p>
+          <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+        </li>
+        <li class="news-item">
+          <div class="news-meta"><time datetime="2026-12-12">2026-12-12</time><span class="badge">合集完成</span></div>
+          <h3>年度合集《糖纸里的这一年》</h3>
+          <p>完成全部剪辑，收录 2026 年四个栏目的 42 段短片与 96 张仍带糖渍的手写笔记，按季度分成四个章节。</p>
+          <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+        </li>
+        <li class="news-item">
+          <div class="news-meta"><time datetime="2026-11-30">2026-11-30</time><span class="badge">栏目调整</span></div>
+          <h3>城市漫游改为双周更新</h3>
+          <p>为了腾出更完整的拍摄准备与配乐录制时间，“城市慢行十分钟”自 12 月起改为双周更新，探店与手作栏目保持不变。</p>
+          <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">73</span></button>
+        </li>
+        <li class="news-item">
+          <div class="news-meta"><time datetime="2026-11-15">2026-11-15</time><span class="badge">线下活动</span></div>
+          <h3>社区烘焙教室公开课</h3>
+          <p>现场教做最基础的黄油曲奇，并分享了糖v心log 判断一家甜品店值不值得回访的三条标准，当场合计来了 60 位读者。</p>
+          <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="num">54</span></button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">问答</p>
+        <h2>关于糖v心log的常见问题</h2>
+        <p class="section-lead">更新节奏、合作方式、内容转载与官网差异，这里一次说清。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>糖v心log 多久更新一次？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>每周三、周六各更新一期，全年不少于 100 期。节令特辑与线下活动会提前三到五天在官网“动态”里公告，订阅后也会收到提醒邮件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>想和糖v心log 合作应该怎么做？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>请把需求、时间安排与内容方向发送到 hi@tangvxinlog.com，我们会在三个工作日内回复。与甜味无关的推广一律不接，涉及配方改写的合作需要提前沟通拍摄周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>官网栏目和视频平台的内容一样吗？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>一样，但官网更完整。栏目页会保留原始文字笔记、配方数据与探店评分，视频平台只呈现剪辑后的影像部分，部分长文笔记只在本站发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>我可以转载糖v心log 的内容吗？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>非商业用途请注明来源并附上官网链接，保留完整署名与文字内容；商业用途需要先取得书面许可，通过上面的合作邮箱联系即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">联系</p>
+        <h2>联系糖v心log</h2>
+        <p>无论是推荐一间你常去的甜品店，还是想一起做一期联名内容，都可以从下面的入口找到我们。邮件是回复最快的方式。</p>
+        <ul class="contact-list">
+          <li><span>合作邮箱</span><a href="mailto:hi@tangvxinlog.com">hi@tangvxinlog.com</a></li>
+          <li><span>内容投稿</span><a href="mailto:log@tangvxinlog.com">log@tangvxinlog.com</a></li>
+          <li><span>更新通知</span>每周三、周六晚间寄出</li>
+        </ul>
+        <button class="btn ghost" type="button" id="copyBtn">复制本页链接</button>
+      </div>
+      <form class="subscribe" id="subscribeForm" novalidate>
+        <h3>订阅糖v心log 更新</h3>
+        <label for="email">邮箱地址</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <button class="btn primary" type="submit">订阅更新</button>
+        <p class="form-note">每期更新后寄出一次提醒，可随时退订，我们不会把邮箱用于其他用途。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-logo">糖v心log</p>
+      <p>糖v心log官网 · 甜味生活影像日志，记录烘焙、甜品探店、城市漫游与手作日常，每周三、周六更新。</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="#about">品牌</a>
+      <a href="#columns">栏目</a>
+      <a href="#news">动态</a>
+      <a href="#faq">问答</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+  <div class="wrap">
+    <p class="copyright">© 2026 糖v心log官网 版权所有 · 内容未经许可请勿商用转载</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "糖v心log官网",
+  "alternateName": "糖v心log",
+  "url": "https://www.tangvxinlog.com/",
+  "inLanguage": "zh-CN",
+  "description": "糖v心log官网是糖V心甜味生活影像日志的官方站点，提供栏目导航、最新动态、作品合集与官方联系入口。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "糖v心log",
+    "email": "hi@tangvxinlog.com"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tangvxinlog.com/#columns?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('nav');
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth < 768) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = (card.dataset.tags || '').split(',');
+      var pool = ((card.dataset.keywords || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var qOk = !q || pool.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.classList.toggle('hide', !show);
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed', 'true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.save-btn')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这个栏目' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var liked = btn.classList.toggle('liked');
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      num.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+  window.addEventListener('resize', function () {
+    Array.prototype.slice.call(document.querySelectorAll('.faq-item.open')).forEach(function (item) {
+      var a = item.querySelector('.faq-a');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        toast('本页链接已复制到剪贴板');
+      }, function () {
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        toast('本页链接已复制到剪贴板');
+      } catch (err) {
+        toast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = document.getElementById('email');
+    var val = input.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+      toast('请填写有效的邮箱地址，例如 you@example.com');
+      input.focus();
+      return;
+    }
+    toast('订阅成功，更新会先寄给你');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
