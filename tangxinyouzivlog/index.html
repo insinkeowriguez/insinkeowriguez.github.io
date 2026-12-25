@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心柚子vlog在线观看_柚子日常vlog_治愈系生活vlog</title>
+<meta name="description" content="溏心柚子vlog在线观看官方收录站，汇集柚子日常vlog、治愈系生活短片与城市漫游记录，按主题分类，高清流畅在线播放，支持点赞与收藏。">
+<meta name="keywords" content="溏心柚子vlog在线观看,柚子日常vlog,治愈系生活vlog,生活记录短片">
+<meta name="theme-color" content="#e0711a">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+  :root{
+    --brand:#e0711a;
+    --brand-strong:#b8540c;
+    --brand-soft:#fdf1e4;
+    --accent:#1f6b7a;
+    --ink:#15232b;
+    --muted:#5c6d78;
+    --line:#e1e9ef;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{margin:0;padding:0;list-style:none}
+  button{font-family:inherit}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  section{scroll-margin-top:88px}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.85rem 0;
+  }
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.01em}
+  .logo-mark{
+    width:36px;height:36px;flex:0 0 36px;border-radius:12px;
+    background:linear-gradient(135deg,#f0a05a,#d1600f);
+    color:#fff;font-size:.95rem;font-weight:700;
+    display:grid;place-items:center;
+  }
+  .logo-text{font-size:clamp(.82rem,2.4vw,1.02rem);line-height:1.3}
+  .site-nav ul{display:flex;gap:1.6rem}
+  .site-nav a{
+    display:inline-block;font-size:.94rem;color:var(--muted);
+    padding:.2rem 0;border-bottom:2px solid transparent;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-strong);border-color:var(--brand)}
+  .nav-toggle{
+    display:none;align-items:center;gap:.35rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:10px;padding:.45rem .85rem;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 88% -10%,rgba(240,138,60,.20),transparent 62%),
+      radial-gradient(700px 380px at 5% 110%,rgba(31,107,122,.14),transparent 60%),
+      linear-gradient(180deg,#ffffff,#edf4f8);
+    padding:3.4rem 0 3.2rem;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr .95fr;
+    gap:2.6rem;align-items:center;
+  }
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;
+    color:var(--brand-strong);background:rgba(224,113,26,.11);
+    padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{
+    font-size:clamp(1.45rem,4vw,2.2rem);
+    line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+  }
+  .lede{font-size:1rem;color:var(--muted);margin:0 0 1.6rem;max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.75rem 1.45rem;border-radius:999px;
+    font-size:.94rem;font-weight:600;cursor:pointer;
+    border:1px solid transparent;
+    transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease,color .22s ease;
+  }
+  .btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+  .btn-primary{background:var(--brand-strong);color:#fff;box-shadow:0 16px 28px -16px rgba(184,84,12,.95)}
+  .btn-primary:hover{background:#a2460a;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-strong);transform:translateY(-2px)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+  .hero-stats li{display:flex;flex-direction:column}
+  .hero-stats strong{font-size:1.15rem;color:var(--accent)}
+  .hero-stats span{font-size:.82rem;color:var(--muted)}
+  .hero-visual{position:relative}
+  .hero-visual img{
+    width:100%;aspect-ratio:4/3;object-fit:cover;
+    border-radius:22px;
+    box-shadow:0 44px 70px -42px rgba(15,35,50,.62);
+  }
+  .hero-tag{
+    position:absolute;left:-.6rem;bottom:-1.1rem;max-width:74%;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.7rem .95rem;font-size:.8rem;color:var(--muted);
+    box-shadow:0 20px 34px -24px rgba(15,35,50,.7);
+  }
+  .hero-tag b{color:var(--ink);display:block;font-size:.88rem}
+
+  /* ---------- Sections ---------- */
+  .section{padding:3.6rem 0}
+  .section-alt{background:linear-gradient(180deg,#ffffff,#f7fbfd)}
+  .section-head{max-width:48em;margin-bottom:1.9rem}
+  .section-head h2{
+    font-size:clamp(1.3rem,2.6vw,1.85rem);
+    margin:0 0 .6rem;line-height:1.35;
+  }
+  .section-head p{margin:0;color:var(--muted);font-size:.96rem}
+
+  /* ---------- Filters ---------- */
+  .filters{
+    display:flex;flex-wrap:wrap;gap:.9rem;
+    align-items:center;justify-content:space-between;
+    margin-bottom:1.5rem;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem}
+  .tag-btn{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;
+    transition:background .2s ease,border-color .2s ease,color .2s ease;
+  }
+  .tag-btn:hover{border-color:var(--brand);color:var(--brand-strong)}
+  .tag-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .tag-btn[aria-pressed="true"]{
+    background:var(--brand-strong);border-color:var(--brand-strong);
+    color:#fff;font-weight:600;
+  }
+  .search-field{flex:1 1 260px;max-width:360px}
+  .search-field input{
+    width:100%;padding:.62rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+    transition:border-color .2s ease,box-shadow .2s ease;
+  }
+  .search-field input:focus{
+    outline:none;border-color:var(--brand);
+    box-shadow:0 0 0 3px rgba(224,113,26,.16);
+  }
+  .empty-tip{
+    margin:1rem 0 0;padding:1rem 1.2rem;border-radius:14px;
+    background:var(--brand-soft);border:1px dashed rgba(224,113,26,.5);
+    color:var(--brand-strong);font-size:.9rem;
+  }
+
+  /* ---------- Cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.35rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-5px);
+    border-color:#f0c39b;
+    box-shadow:0 24px 40px -28px rgba(15,35,50,.62);
+  }
+  .card.hide{display:none}
+  .card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e7eef3}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+  .card:hover .card-media img{transform:scale(1.06)}
+  .card-badge{
+    position:absolute;top:.75rem;left:.75rem;
+    background:rgba(255,255,255,.94);color:var(--brand-strong);
+    font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    padding:.22rem .6rem;border-radius:999px;
+  }
+  .card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card-body h3{font-size:1rem;line-height:1.5;margin:0}
+  .card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+  .card-actions{margin-top:auto;display:flex;gap:.5rem;padding-top:.5rem;flex-wrap:wrap}
+  .pill{
+    display:inline-flex;align-items:center;gap:.35rem;
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.3rem .78rem;font-size:.8rem;cursor:pointer;
+    transition:background .2s ease,border-color .2s ease,color .2s ease;
+  }
+  .pill:hover{border-color:var(--brand);color:var(--brand-strong)}
+  .pill:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .pill.on{
+    background:var(--brand-soft);border-color:var(--brand);
+    color:var(--brand-strong);font-weight:600;
+  }
+  .pill .ico{font-size:.92rem;line-height:1}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:start}
+  .about-grid p{color:var(--muted);font-size:.96rem;margin:0 0 1rem}
+  .about-grid p:last-of-type{margin-bottom:1.4rem}
+  .creator-card{
+    background:#fff;border:1px solid var(--line);border-radius:20px;
+    padding:1.5rem;box-shadow:0 26px 46px -34px rgba(15,35,50,.6);
+  }
+  .creator-card img{border-radius:16px;aspect-ratio:1/1;object-fit:cover;margin-bottom:1rem}
+  .creator-card h3{margin:0 0 .2rem;font-size:1.05rem}
+  .creator-card span{font-size:.84rem;color:var(--brand-strong)}
+  .creator-meta{display:flex;gap:1.4rem;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}
+  .creator-meta div{display:flex;flex-direction:column}
+  .creator-meta strong{font-size:1rem;color:var(--accent)}
+  .creator-meta em{font-style:normal;font-size:.76rem;color:var(--muted)}
+
+  /* ---------- Guide ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:18px;
+    padding:1.4rem;position:relative;
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:0 22px 38px -28px rgba(15,35,50,.6)}
+  .step-num{
+    display:inline-grid;place-items:center;
+    width:34px;height:34px;border-radius:10px;
+    background:var(--brand-soft);color:var(--brand-strong);
+    font-weight:800;font-size:.92rem;margin-bottom:.8rem;
+  }
+  .step h3{margin:0 0 .45rem;font-size:1rem}
+  .step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:56em}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;
+    padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--ink);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    cursor:pointer;transition:color .2s ease,background .2s ease;
+  }
+  .faq-q:hover{color:var(--brand-strong);background:var(--brand-soft)}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+  .faq-icon{
+    flex:0 0 auto;width:24px;height:24px;border-radius:50%;
+    display:grid;place-items:center;font-size:.9rem;
+    background:var(--brand-soft);color:var(--brand-strong);
+    transition:transform .25s ease;
+  }
+  .faq-item.open .faq-icon{transform:rotate(45deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;
+    transition:max-height .32s ease;
+  }
+  .faq-item.open .faq-a{max-height:300px}
+  .faq-a p{margin:0;padding:0 1.2rem 1.15rem;font-size:.9rem;color:var(--muted)}
+
+  /* ---------- Footer ---------- */
+  .site-footer{
+    background:#12212a;color:#c2d2da;
+    padding:3rem 0 1.4rem;margin-top:1rem;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.5fr .8fr 1fr;gap:2.2rem}
+  .footer-title{font-weight:700;color:#fff;font-size:.98rem;margin:0 0 .8rem}
+  .footer-brand{display:flex;align-items:center;gap:.55rem;font-weight:700;color:#fff;margin-bottom:.8rem}
+  .site-footer p{font-size:.87rem;line-height:1.8;margin:0 0 .8rem;color:#a9bcc6}
+  .footer-links li{margin-bottom:.45rem}
+  .footer-links a{
+    font-size:.87rem;color:#a9bcc6;
+    transition:color .2s ease,padding-left .2s ease;
+  }
+  .footer-links a:hover,.footer-links a:focus-visible{color:#f6b26b;padding-left:.25rem}
+  .footer-copy{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+    font-size:.8rem;color:#8ba0ab;
+  }
+  .copy-btn{
+    border:1px solid rgba(255,255,255,.22);background:transparent;color:#d7e4ea;
+    border-radius:999px;padding:.42rem 1rem;font-size:.8rem;cursor:pointer;
+    transition:background .2s ease,border-color .2s ease,color .2s ease;
+  }
+  .copy-btn:hover{background:rgba(246,178,107,.16);border-color:#f6b26b;color:#f6b26b}
+  .copy-btn:focus-visible{outline:2px solid #f6b26b;outline-offset:2px}
+
+  /* ---------- To-top ---------- */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-strong);
+    font-size:1rem;cursor:pointer;
+    box-shadow:0 16px 28px -18px rgba(15,35,50,.7);
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .25s ease,transform .25s ease,visibility .25s ease,background .2s ease;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .to-top:hover{background:var(--brand-soft)}
+  .to-top:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* ---------- Toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,14px);
+    background:#15232b;color:#fff;font-size:.86rem;
+    padding:.7rem 1.2rem;border-radius:999px;
+    box-shadow:0 20px 34px -20px rgba(0,0,0,.8);
+    opacity:0;visibility:hidden;pointer-events:none;z-index:95;
+    transition:opacity .25s ease,transform .25s ease,visibility .25s ease;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* ---------- Modal ---------- */
+  .modal{
+    position:fixed;inset:0;z-index:90;display:none;
+    place-items:center;padding:1.2rem;
+    background:rgba(10,22,30,.58);
+  }
+  .modal.show{display:grid}
+  .modal-card{
+    width:min(520px,100%);max-height:86vh;overflow:auto;
+    background:#fff;border-radius:20px;padding:1.6rem;
+    box-shadow:0 40px 70px -34px rgba(0,0,0,.8);
+    animation:pop .22s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+  .modal-card h3{margin:0 0 .35rem;font-size:1.12rem}
+  .modal-card .role{color:var(--brand-strong);font-size:.86rem;margin-bottom:1rem}
+  .modal-card p{font-size:.9rem;color:var(--muted);margin:0 0 .9rem}
+  .modal-list{display:grid;gap:.55rem;margin-bottom:1.2rem}
+  .modal-list li{
+    font-size:.88rem;color:var(--muted);
+    padding-left:.9rem;position:relative;
+  }
+  .modal-list li::before{
+    content:"";position:absolute;left:0;top:.72em;
+    width:6px;height:6px;border-radius:50%;background:var(--brand);
+  }
+  .modal-close{
+    width:100%;padding:.7rem;border-radius:999px;border:0;
+    background:var(--brand-strong);color:#fff;font-size:.92rem;font-weight:600;cursor:pointer;
+    transition:background .2s ease;
+  }
+  .modal-close:hover{background:#a2460a}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem}
+    .hero-visual{order:-1}
+    .hero-visual img{aspect-ratio:16/9}
+    .about-grid{grid-template-columns:1fr;gap:1.8rem}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:1.8rem}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    .site-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 22px 38px -26px rgba(15,35,50,.7);
+    }
+    .site-nav.open{display:block}
+    .site-nav ul{flex-direction:column;gap:0}
+    .site-nav a{
+      display:block;width:100%;padding:.8rem 4%;
+      border-bottom:1px solid var(--line);border-left:3px solid transparent;
+    }
+    .site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);border-left-color:var(--brand)}
+    .header-inner{padding:.7rem 0}
+    .section{padding:2.8rem 0}
+    .hero{padding:2.4rem 0 2.6rem}
+    .hero-tag{position:static;max-width:100%;margin-top:1rem;box-shadow:none}
+    .hero-stats{gap:1.1rem}
+    .filters{flex-direction:column;align-items:stretch}
+    .search-field{max-width:none}
+    .footer-grid{grid-template-columns:1fr}
+    .footer-copy{flex-direction:column;align-items:flex-start}
+  }
+  @media (max-width:480px){
+    .grid{grid-template-columns:1fr}
+    .btn{width:100%;justify-content:center}
+    .hero-actions{gap:.6rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home" aria-label="溏心柚子vlog在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">柚</span>
+      <span class="logo-text">溏心柚子vlog在线观看</span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#latest">最新上线</a></li>
+        <li><a href="#about">关于柚子</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">生活影像收录站</p>
+        <h1>溏心柚子vlog在线观看</h1>
+        <p class="lede">这里是创作者溏心柚子的官方收录站，集中上线她自 2023 年以来的生活短片：清晨的厨房、深夜的书桌、老城的街角，还有一年四季的山野与露营。全部柚子日常vlog按主题归档，打开即可观看，无需注册，也没有中途弹出的广告。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#latest">立即观看最新一集</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>186</strong><span>支上线短片</span></li>
+          <li><strong>每周三更</strong><span>周二 · 四 · 六</span></li>
+          <li><strong>1080P</strong><span>全程免费在线观看</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/yuzihero/900/700" alt="溏心柚子vlog在线观看：清晨阳光照进厨房，台面上摆着刚切开的柚子与一杯热茶" width="900" height="700">
+        <div class="hero-tag">
+          <b>本期推荐</b>
+          秋天的第一杯柚子茶 · 09 分 42 秒
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="latest">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>最新上线的柚子日常vlog</h2>
+        <p>用标签缩小范围，或者直接在搜索框输入片名关键词。点击卡片上的爱心可以点赞，点击星标可以收藏，收藏记录会保存在当前浏览器中。</p>
+      </div>
+
+      <div class="filters">
+        <div class="tags" role="group" aria-label="按主题筛选视频">
+          <button class="tag-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-filter="美食" aria-pressed="false">美食</button>
+          <button class="tag-btn" type="button" data-filter="城市" aria-pressed="false">城市</button>
+          <button class="tag-btn" type="button" data-filter="日常" aria-pressed="false">日常</button>
+          <button class="tag-btn" type="button" data-filter="户外" aria-pressed="false">户外</button>
+        </div>
+        <div class="search-field">
+          <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索柚子日常vlog</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词，如：柚子茶" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-id="yzu-01" data-tag="美食" data-search="秋天的第一杯柚子茶 厨房 慢煮 蜂蜜柚子茶 治愈日常 剥皮 取肉">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi01/640/400" alt="溏心柚子vlog在线观看：厨房台面上正在小火慢煮的蜂蜜柚子茶" loading="lazy" width="640" height="400">
+            <span class="card-badge">美食</span>
+          </div>
+          <div class="card-body">
+            <h3>秋天的第一杯柚子茶</h3>
+            <p>厨房台面上的慢镜头，从剥皮、取肉到小火慢煮，把一杯柚子茶需要的耐心完整拍进画面。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《秋天的第一杯柚子茶》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">328</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《秋天的第一杯柚子茶》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-02" data-tag="城市" data-search="老城街角 黄昏漫游 骑楼 修表铺 糖炒栗子 城市">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi02/640/400" alt="溏心柚子vlog在线观看：老城骑楼街道在黄昏时分的暖色街景" loading="lazy" width="640" height="400">
+            <span class="card-badge">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>老城街角的黄昏漫游</h3>
+            <p>沿着旧城区的骑楼走了四十分钟，镜头里有修表铺、理发店，还有刚出锅的糖炒栗子。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《老城街角的黄昏漫游》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">214</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《老城街角的黄昏漫游》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-03" data-tag="日常" data-search="雨天 手帐 胶片相册 窗玻璃 日常 安静">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi03/640/400" alt="溏心柚子vlog在线观看：雨天窗边的书桌，摊开的手帐与胶片相册" loading="lazy" width="640" height="400">
+            <span class="card-badge">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>雨天的手帐与胶片</h3>
+            <p>窗玻璃上的水痕、翻开的旧相册，以及一张写坏了的日程表，构成一个安静又完整的下午。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《雨天的手帐与胶片》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">187</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《雨天的手帐与胶片》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-04" data-tag="户外" data-search="山谷 露营 帐篷 咖啡 日落 星空 户外">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi04/640/400" alt="溏心柚子vlog在线观看：山谷营地搭好的帐篷与黄昏时分的山脉剪影" loading="lazy" width="640" height="400">
+            <span class="card-badge">户外</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷露营的两天一夜</h3>
+            <p>搭帐篷、煮咖啡、等日落，夜里的风把天幕吹得鼓起来，星星比想象中更密一些。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《山谷露营的两天一夜》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">402</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《山谷露营的两天一夜》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-05" data-tag="日常" data-search="一个人的早晨 六点 磨豆 手冲 烤面包 阳光 日常">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi05/640/400" alt="溏心柚子vlog在线观看：清晨六点的窗边，手冲咖啡与刚烤好的面包" loading="lazy" width="640" height="400">
+            <span class="card-badge">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>一个人的早晨</h3>
+            <p>六点二十起床，磨豆、手冲、烤面包，再慢悠悠地把房间晒满阳光，然后才开始一天。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《一个人的早晨》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">276</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《一个人的早晨》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-06" data-tag="城市" data-search="毕业季 回访 旧校园 操场 豆浆窗口 城市">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi06/640/400" alt="溏心柚子vlog在线观看：毕业三年后回访的旧校园操场与空看台" loading="lazy" width="640" height="400">
+            <span class="card-badge">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>毕业季回访旧校园</h3>
+            <p>毕业三年后回到学校，操场还在，卖豆浆的窗口换了招牌，路过的学弟学妹看起来更年轻了。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《毕业季回访旧校园》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">193</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《毕业季回访旧校园》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-07" data-tag="美食" data-search="周末集市 当季水果 柚子 柿子 石榴 摊主 美食">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi07/640/400" alt="溏心柚子vlog在线观看：周末集市摊位上堆成小山的柚子、柿子与石榴" loading="lazy" width="640" height="400">
+            <span class="card-badge">美食</span>
+          </div>
+          <div class="card-body">
+            <h3>周末集市：一篮子当季水果</h3>
+            <p>摊位上的柚子、柿子和石榴堆成小山，和摊主聊了半小时的收成与雨水，最后装满一整篮。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《周末集市：一篮子当季水果》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">158</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《周末集市：一篮子当季水果》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-id="yzu-08" data-tag="日常" data-search="深夜书桌 整理 台灯 书架 拍摄清单 日常">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yuzi08/640/400" alt="溏心柚子vlog在线观看：深夜台灯下整理好的书桌与按颜色排好的书" loading="lazy" width="640" height="400">
+            <span class="card-badge">日常</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜书桌整理</h3>
+            <p>把散落的书按颜色重新排好，擦掉台灯上的灰，再写下新一周的拍摄清单，最后关灯。</p>
+            <div class="card-actions">
+              <button class="pill like" type="button" aria-pressed="false" aria-label="给《深夜书桌整理》点赞">
+                <span class="ico" aria-hidden="true">♡</span><span class="count">241</span>
+              </button>
+              <button class="pill fav" type="button" aria-pressed="false" aria-label="收藏《深夜书桌整理》">
+                <span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的柚子日常vlog，换个关键词试试，比如「露营」或「早晨」。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于溏心柚子与这个影像站</h2>
+        <p>一支短片大概九分钟，够把一件小事讲完，也够让人跟着做一遍。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>溏心柚子是一位持续更新的生活影像创作者，镜头常年对准厨房、书桌和城市街角。她的片子节奏不快，习惯把一件事拍完整：剥一颗柚子的全过程、整理书桌的每一个角落、走过一条老街的每一步。</p>
+          <p>观众在这些片段里看到的不是被剪得零碎的“精彩瞬间”，而是可以照着做一遍的日常。正因如此，很多人把「溏心柚子vlog在线观看」当成固定的晚间节目，一集一集慢慢看完。</p>
+          <p>本站作为官方收录站，负责把每一支 vlog 归档到对应主题，并标注拍摄时间与地点，方便你按需要快速找到想重看的那一集。页面内所有内容都可以直接在线观看，也欢迎把喜欢的片段收藏起来慢慢回放。</p>
+          <button class="btn btn-ghost" id="authorBtn" type="button">查看创作者资料</button>
+        </div>
+        <div class="creator-card">
+          <img src="https://picsum.photos/seed/yuziauthor/520/520" alt="溏心柚子vlog在线观看：创作者溏心柚子在窗边整理拍摄笔记的工作照" loading="lazy" width="520" height="520">
+          <h3>溏心柚子</h3>
+          <span>生活影像创作者 · 剪辑师</span>
+          <div class="creator-meta">
+            <div><strong>186</strong><em>支短片</em></div>
+            <div><strong>3</strong><em>年更新</em></div>
+            <div><strong>4</strong><em>个主题</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>在线观看指南</h2>
+        <p>三步就能把想看的那一集找出来，剩下的交给播放器。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>选一个主题</h3>
+          <p>用美食、城市、日常、户外四个标签缩小范围，同一个主题的柚子日常vlog会连续排列，适合一次看完。</p>
+        </div>
+        <div class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>直接在线播放</h3>
+          <p>站内片源全部支持在线观看，不需要下载任何客户端，也不用登录账号，点开就能从第一秒看到最后。</p>
+        </div>
+        <div class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>点赞并收藏追更</h3>
+          <p>点一下卡片上的星标即可收藏，记录保存在当前浏览器；点爱心能看到即时的数字变化，方便下次回来接着看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于观看、更新与收藏，这里集中回答被问得最多的几个问题。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>溏心柚子vlog在线观看需要注册或者付费吗？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。站内所有生活短片都可以直接在线观看，页面不设登录门槛，也不做付费解锁，打开就能从头看到尾。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>新片一般什么时候更新？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>固定在每周二、周四、周六晚间各更新一支，遇到节假日会额外加更。最新一批上线的片子总是排在最前面。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>怎么知道某一集属于哪个主题？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>每张卡片左上角都有主题标签，也可以用上方的筛选按钮批量查看同一主题的柚子日常vlog，搜索结果会同步更新。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>收藏和点赞会保存多久？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>收藏状态保存在当前浏览器的本地存储里，清理浏览器数据后需要重新标记；点赞数显示的是站内累计，会随时间不断变化。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>可以推荐自己的作品或提出改进建议吗？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。通过页脚的联系邮箱发送片源链接与简短介绍，我们会在两周内回复；对播放体验的建议同样欢迎。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true">柚</span>
+          <span>溏心柚子vlog在线观看</span>
+        </div>
+        <p>专注记录治愈系生活vlog的官方收录站，把厨房、书桌、街角与山野的日常，一集一集安静地留在这里。</p>
+        <p>合作与投稿：hello@yuzivlog.example</p>
+      </div>
+      <div>
+        <p class="footer-title">站内导航</p>
+        <ul class="footer-links">
+          <li><a href="#home">首页</a></li>
+          <li><a href="#latest">最新上线</a></li>
+          <li><a href="#about">关于柚子</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">热门主题</p>
+        <ul class="footer-links">
+          <li><a href="#latest">柚子茶的慢煮时光</a></li>
+          <li><a href="#latest">城市黄昏漫游</a></li>
+          <li><a href="#latest">山谷露营记录</a></li>
+          <li><a href="#latest">一个人的早晨</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <span>© 2026 溏心柚子vlog在线观看 · 保留所有权利</span>
+      <button class="copy-btn" id="copyBtn" type="button">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle" aria-hidden="true">
+  <div class="modal-card">
+    <h3 id="authorModalTitle">创作者资料 · 溏心柚子</h3>
+    <p class="role">生活影像创作者 / 剪辑师</p>
+    <p>自 2023 年起持续更新生活短片，累计上线 186 支作品，取景以南方老城与近郊山野为主，坚持自然光与手持拍摄。</p>
+    <ul class="modal-list">
+      <li>代表系列：《柚子茶的一百种做法》《街角黄昏》《一个人的早晨》</li>
+      <li>常用器材：自然光 + 微单 + 一支 35mm 镜头</li>
+      <li>更新节奏：每周二、四、六晚间各一支</li>
+      <li>拍摄主张：把一件小事拍完整，比拍得漂亮更重要</li>
+      <li>合作邮箱：hello@yuzivlog.example</li>
+    </ul>
+    <button class="modal-close" id="authorModalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yuzivlog.example/#website",
+      "name": "溏心柚子vlog在线观看",
+      "url": "https://yuzivlog.example/",
+      "description": "溏心柚子vlog在线观看官方收录站，汇集柚子日常vlog与治愈系生活短片，按主题分类，高清流畅在线播放。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://yuzivlog.example/#brand",
+      "name": "溏心柚子vlog在线观看",
+      "slogan": "把一件小事拍完整的柚子日常vlog",
+      "description": "记录厨房、书桌、城市街角与山野露营的生活影像品牌，每周更新柚子日常vlog。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+
+  navToggle.addEventListener("click", function () {
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.textContent = open ? "收起" : "菜单";
+  });
+
+  siteNav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      if (siteNav.classList.contains("open")) {
+        siteNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.textContent = "菜单";
+      }
+    });
+  });
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll(".tag-btn"));
+  var searchInput = document.getElementById("searchInput");
+  var emptyTip = document.getElementById("emptyTip");
+  var activeTag = "all";
+
+  function applyFilter() {
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+
+    cards.forEach(function (card) {
+      var tagOk = activeTag === "all" || card.getAttribute("data-tag") === activeTag;
+      var text = (card.getAttribute("data-search") || "").toLowerCase();
+      var qOk = q === "" || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.classList.toggle("hide", !show);
+      if (show) { visible += 1; }
+    });
+
+    emptyTip.hidden = visible !== 0;
+  }
+
+  tagBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activeTag = btn.getAttribute("data-filter");
+      tagBtns.forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("search", applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll(".like").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var countEl = btn.querySelector(".count");
+      var icoEl = btn.querySelector(".ico");
+      var current = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle("on");
+      btn.setAttribute("aria-pressed", String(on));
+      countEl.textContent = on ? current + 1 : current - 1;
+      icoEl.textContent = on ? "♥" : "♡";
+    });
+  });
+
+  /* ---------- 收藏（本地保存） ---------- */
+  var FAV_KEY = "yuzi-vlog-favs";
+  var favs = [];
+  try {
+    favs = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+    if (!Array.isArray(favs)) { favs = []; }
+  } catch (e) {
+    favs = [];
+  }
+
+  function saveFavs() {
+    try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) {}
+  }
+
+  function paintFav(btn, on) {
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", String(on));
+    btn.querySelector(".ico").textContent = on ? "★" : "☆";
+    btn.querySelector(".label").textContent = on ? "已收藏" : "收藏";
+  }
+
+  document.querySelectorAll(".fav").forEach(function (btn) {
+    var card = btn.closest(".card");
+    var id = card ? card.getAttribute("data-id") : "";
+
+    if (favs.indexOf(id) !== -1) { paintFav(btn, true); }
+
+    btn.addEventListener("click", function () {
+      var on = !btn.classList.contains("on");
+      paintFav(btn, on);
+      if (on) {
+        if (favs.indexOf(id) === -1) { favs.push(id); }
+        showToast("已收藏这一集，下次打开还能看到");
+      } else {
+        favs = favs.filter(function (x) { return x !== id; });
+        showToast("已取消收藏");
+      }
+      saveFavs();
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if (toastTimer) { window.clearTimeout(toastTimer); }
+    toastTimer = window.setTimeout(function () {
+      toastEl.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll(".faq-item").forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function () {
+      var open = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach(function (other) {
+        other.classList.remove("open");
+        other.querySelector(".faq-q").setAttribute("aria-expanded", "false");
+      });
+      if (!open) {
+        item.classList.add("open");
+        q.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+
+  /* ---------- 创作者资料弹窗 ---------- */
+  var modal = document.getElementById("authorModal");
+  var authorBtn = document.getElementById("authorBtn");
+  var modalClose = document.getElementById("authorModalClose");
+
+  function openModal() {
+    modal.classList.add("show");
+    modal.setAttribute("aria-hidden", "false");
+    modalClose.focus();
+  }
+  function closeModal() {
+    modal.classList.remove("show");
+    modal.setAttribute("aria-hidden", "true");
+    authorBtn.focus();
+  }
+
+  authorBtn.addEventListener("click", openModal);
+  modalClose.addEventListener("click", closeModal);
+  modal.addEventListener("click", function (e) {
+    if (e.target === modal) { closeModal(); }
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal.classList.contains("show")) { closeModal(); }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById("copyBtn");
+  copyBtn.addEventListener("click", function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("本页链接已复制，快分享给同好");
+      }).catch(function () {
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    showToast(ok ? "本页链接已复制，快分享给同好" : "复制失败，请手动复制地址栏链接");
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  function updateToTop() {
+    toTop.classList.toggle("show", window.scrollY > 460);
+  }
+  window.addEventListener("scroll", updateToTop, { passive: true });
+  updateToTop();
+
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>
