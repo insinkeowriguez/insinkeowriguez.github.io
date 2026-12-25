@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨卜扌喿辶畐_汉字部件解构_字形文创品牌</title>
+<meta name="description" content="巨卜扌喿辶畐是专注汉字部件解构的字形设计与文创品牌，提供定制字库、部件图谱出版、展览视觉与线下工作坊，以现代网格重新观察偏旁部首，让部件成为创作主角。">
+<meta name="keywords" content="巨卜扌喿辶畐,汉字部件解构,字形文创品牌,部件图谱,偏旁部首设计,定制字库,字形设计">
+<meta name="theme-color" content="#0e5c63">
+<link rel="canonical" href="https://jubu-type.example.com/">
+<meta property="og:title" content="巨卜扌喿辶畐_汉字部件解构_字形文创品牌">
+<meta property="og:description" content="专注汉字部件解构的字形设计与文创品牌，做定制字库、部件图谱、展览视觉与公众工作坊。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "巨卜扌喿辶畐",
+  "alternateName": "巨卜扌喿辶畐字形设计工作室",
+  "url": "https://jubu-type.example.com/",
+  "description": "专注汉字部件解构的字形设计与文创品牌，提供定制字库、部件图谱出版、展览视觉与线下工作坊。",
+  "email": "hello@jubu-type.example.com",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州市",
+    "streetAddress": "拱墅区丝织厂路12号3楼"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "定制字库与标题字设计"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "汉字部件图谱出版"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "字形工作坊与展览视觉"}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#0e5c63;
+    --brand-dark:#093e43;
+    --brand-light:#12707a;
+    --accent:#c2571c;
+    --accent-dark:#a8480f;
+    --ink:#12262a;
+    --muted:#52696d;
+    --paper:#f2f7f6;
+    --card:#ffffff;
+    --line:#d7e5e4;
+    --radius:14px;
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    font-size:clamp(0.95rem,1.6vw,1.05rem);
+    line-height:1.78;
+  }
+  img{max-width:100%;height:auto;display:block}
+  [hidden]{display:none !important}
+  a{color:var(--brand)}
+  .container{width:min(92%,var(--maxw));margin-inline:auto}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+    padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{left:0}
+  :focus-visible{outline:3px solid #e79a4d;outline-offset:2px;border-radius:6px}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(242,247,246,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    position:relative;
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.75rem 0;
+  }
+  .brand{
+    display:inline-flex;align-items:center;gap:.6rem;
+    text-decoration:none;color:var(--ink);font-weight:700;
+    font-size:clamp(1rem,2.4vw,1.18rem);letter-spacing:.02em;
+  }
+  .brand-glyph{
+    display:inline-grid;place-items:center;
+    width:2.1rem;height:2.1rem;border-radius:9px;
+    background:var(--brand);color:#fff;font-size:1.05rem;font-weight:700;
+    box-shadow:0 6px 14px rgba(14,92,99,.28);
+  }
+  .nav-toggle{
+    border:1px solid var(--brand);background:#fff;color:var(--brand);
+    border-radius:999px;padding:.45rem 1rem;font:inherit;font-size:.9rem;
+    font-weight:600;cursor:pointer;transition:background .2s,color .2s;
+  }
+  .nav-toggle:hover{background:var(--brand);color:#fff}
+  #primary-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 0 .9rem;
+    box-shadow:0 14px 28px rgba(9,62,67,.14);
+    border-radius:0 0 14px 14px;
+  }
+  #primary-nav.is-open{display:block}
+  .nav-list{list-style:none;margin:0;padding:0}
+  .nav-list a{
+    display:block;padding:.7rem .9rem;text-decoration:none;color:var(--ink);
+    font-weight:600;border-bottom:1px solid var(--line);
+    transition:color .2s,background .2s;
+  }
+  .nav-list a:hover{color:var(--brand);background:#f4faf9}
+  .nav-list li:last-child a{border-bottom:0}
+  .nav-cta{color:var(--accent) !important}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.8rem 1.5rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;text-decoration:none;
+    border:1px solid transparent;cursor:pointer;font-family:inherit;
+    transition:transform .2s,background .2s,box-shadow .25s,color .2s;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(194,87,28,.28)}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#eaf5f4;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.14)}
+  .btn-outline{border-color:var(--brand);color:var(--brand);background:#fff}
+  .btn-outline:hover{background:var(--brand);color:#fff}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:linear-gradient(152deg,#093e43 0%,#0e5c63 55%,#12707a 100%);
+    color:#eaf5f4;
+    padding:clamp(3rem,7vw,5.5rem) 0;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;inset:auto -10% -35% 55%;
+    height:70%;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.12),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;gap:2.4rem}
+  .eyebrow{
+    display:inline-block;margin:0 0 .9rem;
+    font-size:.8rem;font-weight:700;letter-spacing:.14em;
+    color:var(--accent);
+  }
+  .hero .eyebrow{color:#ffc59c}
+  h1{
+    margin:0 0 1rem;
+    font-size:clamp(1.85rem,4.6vw,2.95rem);
+    line-height:1.28;
+    color:#fff;
+    font-weight:800;
+  }
+  .lede{margin:0;color:#cfe5e3;max-width:38em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:.8rem;list-style:none;padding:0;margin:2rem 0 0;
+  }
+  .hero-stats li{
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:12px;padding:.75rem .9rem;
+  }
+  .hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.3}
+  .hero-stats span{font-size:.8rem;color:#b7d7d5}
+  .hero-figure{margin:0}
+  .hero-figure img{
+    border-radius:18px;
+    box-shadow:0 24px 50px rgba(4,30,33,.4);
+    aspect-ratio:5/4;object-fit:cover;width:100%;
+    background:#0c4a50;
+  }
+
+  /* ---------- Sections ---------- */
+  .section{padding:clamp(3rem,6vw,5rem) 0}
+  .section.is-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .section-head{max-width:46em;margin-bottom:2rem}
+  .section-head h2{
+    margin:0 0 .8rem;
+    font-size:clamp(1.5rem,3.2vw,2.15rem);
+    line-height:1.35;font-weight:800;
+  }
+  .section-desc{margin:0;color:var(--muted)}
+
+  .pillars{
+    display:grid;gap:1.1rem;margin-top:2rem;
+    grid-template-columns:minmax(0,1fr);
+  }
+  .pillar{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.4rem;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  }
+  .pillar:hover{
+    transform:translateY(-4px);
+    box-shadow:0 16px 32px rgba(9,62,67,.12);
+    border-color:#bfdbd9;
+  }
+  .pillar h3{margin:.1rem 0 .5rem;font-size:1.1rem}
+  .pillar p{margin:0;color:var(--muted);font-size:.95rem}
+  .pillar .num{
+    display:inline-block;font-size:.8rem;font-weight:700;color:var(--accent);
+    letter-spacing:.1em;margin-bottom:.4rem;
+  }
+
+  /* ---------- Filter chips ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.45rem 1.05rem;font:inherit;font-size:.88rem;
+    font-weight:600;cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* ---------- Parts grid ---------- */
+  .parts-grid{
+    display:grid;gap:1.1rem;grid-template-columns:minmax(0,1fr);
+  }
+  .part-card{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.4rem 1.3rem;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  }
+  .part-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 18px 34px rgba(9,62,67,.13);
+    border-color:#c3dcda;
+  }
+  .part-glyph{
+    margin:0 0 .35rem;font-size:3rem;line-height:1.05;
+    font-weight:800;color:var(--brand);
+  }
+  .part-card h3{margin:0 0 .5rem;font-size:1.05rem}
+  .part-card p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem}
+  .tag{
+    display:inline-block;font-size:.76rem;font-weight:700;
+    padding:.2rem .65rem;border-radius:999px;
+    background:#eaf3f2;color:var(--brand);
+  }
+  .empty-tip{
+    margin:1.4rem 0 0;padding:1rem 1.2rem;border-radius:12px;
+    background:#fff6ef;border:1px solid #f3d8c3;color:#8c4212;font-size:.93rem;
+  }
+
+  /* ---------- Search ---------- */
+  .search-wrap{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+  .search-wrap label{font-size:.88rem;font-weight:700;color:var(--muted)}
+  .search-input{
+    flex:1 1 260px;min-width:0;
+    padding:.72rem 1rem;border:1px solid var(--line);border-radius:999px;
+    font:inherit;font-size:.95rem;color:var(--ink);background:#fff;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search-input:focus{
+    outline:none;border-color:var(--brand);
+    box-shadow:0 0 0 3px rgba(14,92,99,.16);
+  }
+
+  /* ---------- Works ---------- */
+  .works-grid{
+    display:grid;gap:1.3rem;grid-template-columns:minmax(0,1fr);
+  }
+  .work-card{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .28s ease,box-shadow .28s ease;
+  }
+  .work-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(9,62,67,.14);
+  }
+  .work-card figure{margin:0;overflow:hidden;background:#e6efee}
+  .work-card img{
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+    transition:transform .45s ease;
+  }
+  .work-card:hover img{transform:scale(1.05)}
+  .work-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .work-body h3{margin:0;font-size:1.06rem}
+  .work-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+  .work-meta{display:flex;gap:.6rem;margin-top:.6rem;flex-wrap:wrap}
+  .like-btn,.save-btn{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    border-radius:999px;padding:.36rem .85rem;font:inherit;font-size:.83rem;
+    font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+    transition:all .2s;
+  }
+  .like-btn:hover,.save-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .like-btn.is-active{background:#fff2e9;border-color:var(--accent);color:var(--accent)}
+  .like-btn .heart{font-size:.95rem;line-height:1}
+  .save-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* ---------- Method ---------- */
+  .method-grid{display:grid;gap:1.2rem;grid-template-columns:minmax(0,1fr)}
+  .method-card{
+    background:#fff;border-radius:var(--radius);padding:1.5rem 1.4rem;
+    border:1px solid var(--line);border-left:5px solid var(--brand);
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .method-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(9,62,67,.11)}
+  .method-card h3{margin:.1rem 0 .6rem;font-size:1.12rem}
+  .method-card p{margin:0;color:var(--muted);font-size:.94rem}
+  .method-card .step{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+    color:var(--accent);margin-bottom:.3rem;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-list{max-width:52em}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.75rem;overflow:hidden;
+  }
+  .faq-item summary{
+    cursor:pointer;list-style:none;padding:1rem 1.2rem;
+    font-weight:700;display:flex;justify-content:space-between;
+    align-items:center;gap:1rem;color:var(--ink);
+    transition:background .2s;
+  }
+  .faq-item summary:hover{background:#f4faf9}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{
+    content:"+";color:var(--accent);font-size:1.35rem;line-height:1;
+    font-weight:700;flex:0 0 auto;
+  }
+  .faq-item[open] summary::after{content:"−"}
+  .faq-body{
+    padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.94rem;
+    border-top:1px solid var(--line);
+    padding-top:.9rem;
+  }
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+  .contact-info ul{list-style:none;padding:0;margin:1.2rem 0 0}
+  .contact-info li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.94rem}
+  .contact-info li strong{display:block;font-size:.8rem;letter-spacing:.08em;color:var(--accent)}
+  .contact-form{display:grid;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+  .field{display:grid;gap:.35rem}
+  .field label{font-size:.86rem;font-weight:700;color:var(--muted)}
+  .field input,.field select,.field textarea{
+    width:100%;padding:.7rem .9rem;border:1px solid var(--line);
+    border-radius:10px;font:inherit;font-size:.95rem;color:var(--ink);
+    background:#fff;transition:border-color .2s,box-shadow .2s;
+  }
+  .field textarea{min-height:110px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--brand);
+    box-shadow:0 0 0 3px rgba(14,92,99,.16);
+  }
+  .form-note{margin:0;font-size:.82rem;color:var(--muted)}
+
+  /* ---------- Footer ---------- */
+  .site-footer{
+    background:#093e43;color:#c9e2e0;
+    padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;
+  }
+  .footer-grid{display:grid;gap:1.8rem;grid-template-columns:minmax(0,1fr)}
+  .site-footer .brand{color:#fff;margin-bottom:.8rem}
+  .site-footer p{margin:.4rem 0;font-size:.92rem;color:#b4d3d1}
+  .footer-nav{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+  .footer-nav a{color:#d6ebe9;text-decoration:none;font-size:.93rem;transition:color .2s}
+  .footer-nav a:hover{color:#ffc59c}
+  .footer-bottom{
+    margin-top:2rem;padding-top:1.2rem;
+    border-top:1px solid rgba(255,255,255,.16);
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+    font-size:.84rem;color:#9dc0be;
+  }
+
+  /* ---------- Toast & To top ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,1rem);
+    background:#093e43;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 12px 28px rgba(4,30,33,.35);
+    opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+    z-index:120;max-width:86vw;text-align:center;
+  }
+  .toast.is-visible{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;
+    border-radius:50%;border:0;background:var(--brand);color:#fff;
+    font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+    opacity:0;visibility:hidden;transform:translateY(8px);
+    transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+    box-shadow:0 10px 22px rgba(9,62,67,.3);z-index:110;
+  }
+  .to-top.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+  .to-top:hover{background:var(--brand-light)}
+
+  /* ---------- Responsive ---------- */
+  @media (min-width:768px){
+    .nav-toggle{display:none}
+    #primary-nav{
+      display:block;position:static;background:transparent;border:0;
+      padding:0;box-shadow:none;border-radius:0;
+    }
+    .nav-list{display:flex;align-items:center;gap:1.4rem}
+    .nav-list a{
+      padding:.3rem 0;border-bottom:2px solid transparent;font-size:.93rem;
+    }
+    .nav-list a:hover{background:transparent;border-bottom-color:var(--accent)}
+    .nav-list li:last-child a{border-bottom:0}
+    .pillars{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .parts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .works-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .method-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .contact-grid{grid-template-columns:1fr 1.1fr;gap:2.6rem}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+    .hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
+  @media (min-width:1024px){
+    .hero-grid{grid-template-columns:1.08fr .92fr;align-items:center;gap:3rem}
+    .parts-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .works-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .section-head{margin-bottom:2.4rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none !important;animation:none !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="巨卜扌喿辶畐 首页">
+      <span class="brand-glyph" aria-hidden="true">畐</span>
+      <span class="brand-text">巨卜扌喿辶畐</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单 ▾</button>
+    <nav id="primary-nav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#parts">部件库</a></li>
+        <li><a href="#works">近期项目</a></li>
+        <li><a href="#method">工作方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">字形设计 · 部件解构 · 文创工作坊</p>
+        <h1>巨卜扌喿辶畐：把汉字拆开，再让它重新说话</h1>
+        <p class="lede">巨卜扌喿辶畐 是一家专注汉字部件解构的字形设计与文创品牌。我们以《说文解字》的部首体系为底稿，用方格比例与灰度测量重新观察那些被整字吞没的笔画单元，让它们独立站立、重新组合，成为字体、海报与产品上的主角。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#parts">查看部件库</a>
+          <a class="btn btn-ghost" href="#works">浏览近期项目</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>214</strong><span>部首索引</span></li>
+          <li><strong>38</strong><span>套已授权字库</span></li>
+          <li><strong>12</strong><span>场年度工作坊</span></li>
+          <li><strong>6</strong><span>类核心部件</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/jubu-typo-hero/900/720" width="900" height="720" alt="字形设计工作台俯拍：方格纸上摆放着巨、卜、扌、喿、辶、畐六个部件的手绘字稿与比例尺">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">品牌理念</p>
+        <h2>整字是结果，部件才是过程</h2>
+        <p class="section-desc">一个汉字好看，往往不是因为它的含义，而是因为它内部的部件比例恰好平衡。巨卜扌喿辶畐 自 2019 年起持续做这一件事：把字拆到最小单位，再一格一格量出它的重心、留白与灰度。</p>
+      </div>
+      <p>我们相信部件比整字更诚实。它记录了书写者的手势，也记录了千百年来字形演变中的每一次取舍：一笔横画为什么向左倾一点，走之底为什么多出那么一段弧线，声符为什么被压扁。理解这些细节，比记住一个现成的字形更有用。</p>
+      <p>目前团队把工作分成三块，彼此支撑，也各自独立交付：</p>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="num">01</span>
+          <h3>字体设计</h3>
+          <p>为品牌定制标题字与正文字，从 30 个方向样本到完整字库，提供桌面端、网页端与移动端三种格式的授权链路。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">02</span>
+          <h3>部件图谱</h3>
+          <p>逐年整理部首的形态谱系，把同一个部件的十几种写法放进同一张表格对比，形成可检索、可引用的公开档案。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">03</span>
+          <h3>线下工作坊</h3>
+          <p>六人小班，一次课完成一个部件从拆解、测量到成字的全过程，工具由工作室提供，学员带走自己组出的完整字。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-white" id="parts">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">部件库</p>
+        <h2>六个核心部件，六种结构性格</h2>
+        <p class="section-desc">我们长期跟踪的六个部件来自不同的造字逻辑：有的来自形状，有的来自手部动作，有的来自声音，有的来自意义的叠加。点选下方标签，按类别查看它们的形态笔记。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按部件类别筛选">
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="picto" aria-pressed="false">象形</button>
+        <button class="chip" type="button" data-filter="radical" aria-pressed="false">偏旁</button>
+        <button class="chip" type="button" data-filter="huiyi" aria-pressed="false">会意</button>
+        <button class="chip" type="button" data-filter="phonetic" aria-pressed="false">声符</button>
+      </div>
+
+      <div class="parts-grid" id="partsGrid">
+        <article class="part-card" data-cat="picto">
+          <p class="part-glyph" aria-hidden="true">巨</p>
+          <h3>巨 · 承重的外框</h3>
+          <p>「巨」的本义是木工用的方尺，后来才引申为巨大。它的结构极有性格：外框承重，中段横画撑开，是练习外框比例的经典范本，我们习惯把它当作一件容器来看。</p>
+          <span class="tag">象形</span>
+        </article>
+        <article class="part-card" data-cat="picto">
+          <p class="part-glyph" aria-hidden="true">卜</p>
+          <h3>卜 · 两笔之间的重心</h3>
+          <p>龟甲受火后裂开的纹路，就是「卜」最初的样子。两笔之间没有多余装饰，是部件库里最考验重心的一笔——一竖一横向哪边倾一点，整个字的气质就跟着改变。</p>
+          <span class="tag">象形</span>
+        </article>
+        <article class="part-card" data-cat="radical">
+          <p class="part-glyph" aria-hidden="true">扌</p>
+          <h3>扌 · 最稳定的动词</h3>
+          <p>「手」在左边写成「扌」，是汉字里最常见的动作前缀。它参与组成的字超过三百个，形态却基本不变，是部件设计中最稳定的一枚动词。</p>
+          <span class="tag">偏旁</span>
+        </article>
+        <article class="part-card" data-cat="huiyi">
+          <p class="part-glyph" aria-hidden="true">喿</p>
+          <h3>喿 · 树上的节奏</h3>
+          <p>三只鸟在树上鸣叫的样子。上面三个「口」形成密集的堆叠节奏，下面「木」负责收拢重心。它在字里画节奏，也是我们做重复结构时最常用的素材。</p>
+          <span class="tag">会意</span>
+        </article>
+        <article class="part-card" data-cat="radical">
+          <p class="part-glyph" aria-hidden="true">辶</p>
+          <h3>辶 · 向前的拖尾</h3>
+          <p>「走之底」由「辵」简化而来，那道拖尾弧线给整字带来向前的动势。它与内部部件配合时，最讲究留白宽度和最后一笔的收势。</p>
+          <span class="tag">偏旁</span>
+        </article>
+        <article class="part-card" data-cat="phonetic">
+          <p class="part-glyph" aria-hidden="true">畐</p>
+          <h3>畐 · 对称的满器</h3>
+          <p>像一只装满的酒坛，本义为「满」。「福、富、副、幅」里都能见到它作声符的影子。它左右对称、结构规整，是练习方块平衡的最佳起点。</p>
+          <span class="tag">声符</span>
+        </article>
+      </div>
+      <p class="empty-tip" id="partsEmpty" hidden>这个类别下暂时没有已公开的部件笔记，可以切换「全部」查看完整部件库。</p>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">近期项目</p>
+        <h2>部件如何真正落到纸面与屏幕上</h2>
+        <p class="section-desc">以下是巨卜扌喿辶畐 近两年完成的部分项目，涵盖商业字库、展览视觉与文创产品。在搜索框中输入部件名或项目关键词，可即时筛选。</p>
+      </div>
+
+      <div class="search-wrap">
+        <label for="workSearch">搜索项目</label>
+        <input class="search-input" type="search" id="workSearch" placeholder="试试输入「辶」「扌」「星图」或「包装」" autocomplete="off">
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card">
+          <figure>
+            <img src="https://picsum.photos/seed/jubu-work-01/640/480" width="640" height="480" loading="lazy" alt="部件地图 001 展览现场：整面墙按笔画密度排列的部首图谱，从巨的外框结构开始">
+          </figure>
+          <div class="work-body">
+            <h3>部件地图 001</h3>
+            <p>从「巨」的外框结构出发，把 214 个部首按笔画密度重新排列成一张可检索的星图，巡展于杭州与上海两站，并出版了同名图册。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-count="86" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">86</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <figure>
+            <img src="https://picsum.photos/seed/jubu-work-02/640/480" width="640" height="480" loading="lazy" alt="「喿林」字体海报：三个方形口字与一棵木字重叠堆叠构成的节奏图形">
+          </figure>
+          <div class="work-body">
+            <h3>喿林</h3>
+            <p>以三个「口」与一棵「木」的堆叠节律做的字体海报系列，尝试用重复结构做出稳定的视觉节奏，共输出九张。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-count="42" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">42</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <figure>
+            <img src="https://picsum.photos/seed/jubu-work-03/640/480" width="640" height="480" loading="lazy" alt="《走之底的速度》封面设计：一条延展的辶形弧线穿过标题文字">
+          </figure>
+          <div class="work-body">
+            <h3>走之底的速度</h3>
+            <p>围绕「辶」的弧线做的一次动势研究，输出 18 组标题字形，用于一本城市随笔集的封面与章节页。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-count="61" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">61</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <figure>
+            <img src="https://picsum.photos/seed/jubu-work-04/640/480" width="640" height="480" loading="lazy" alt="「畐的方格实验」包装图：对称的畐字图形印在方形礼盒表面">
+          </figure>
+          <div class="work-body">
+            <h3>畐的方格实验</h3>
+            <p>在对角方格内反复调整「畐」的左右对称关系，最终形成一套可用于包装与标识的图形母版。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-count="35" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">35</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <figure>
+            <img src="https://picsum.photos/seed/jubu-work-05/640/480" width="640" height="480" loading="lazy" alt="「卜字留白」文具系列：极简两笔的卜字烫印在笔记本封面与书签上">
+          </figure>
+          <div class="work-body">
+            <h3>卜字留白</h3>
+            <p>两笔之间的留白能做多少种变化？这个系列把答案控制在三毫米的误差内，用于文具品牌的年度视觉。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-count="54" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">54</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <figure>
+            <img src="https://picsum.photos/seed/jubu-work-06/640/480" width="640" height="480" loading="lazy" alt="《扌的三百个动作》字库样张：多组手部部件变形字形排成规则网格">
+          </figure>
+          <div class="work-body">
+            <h3>扌的三百个动作</h3>
+            <p>从 300 多个含「扌」的字里提炼手部变形规律，做成一款 1200 字重的标题字库，已开放商用授权。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-count="97" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-count">97</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="worksEmpty" hidden>没有找到匹配的项目。可以换一个部件名试试，比如「辶」「喿」「畐」，或直接搜索「包装」「字库」。</p>
+    </div>
+  </section>
+
+  <section class="section is-white" id="method">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">工作方法</p>
+        <h2>拆 · 量 · 合：一个部件的三步旅程</h2>
+        <p class="section-desc">每一个进入项目的部件都会走完这三个步骤。顺序不能颠倒，因为拆解决定了它的身份，测量决定了它的比例，而重组决定了它能否被真正用出来。</p>
+      </div>
+      <div class="method-grid">
+        <article class="method-card">
+          <span class="step">STEP 01</span>
+          <h3>拆：回到造字现场</h3>
+          <p>从《说文解字》与出土字形里确认部件的来源与变体，把它放回最初的位置——是手、是木、是裂纹，还是声符。拆解不是破坏，而是找回它在造字时的职责。</p>
+        </article>
+        <article class="method-card">
+          <span class="step">STEP 02</span>
+          <h3>量：用网格说话</h3>
+          <p>在方格纸上给每个部件测量重心、外框比例与笔画灰度，以 0.1 毫米为误差标准记录下来。同一部件的十种写法放进同一张表格，找出最稳定的那一种。</p>
+        </article>
+        <article class="method-card">
+          <span class="step">STEP 03</span>
+          <h3>合：换一个新的语境</h3>
+          <p>最后把部件放进新的场景：与不同的字重组、改变比例、放大或者简化。这一步决定它能不能落地——成为字体里的一笔，或者成为海报上的一个图形。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于合作、授权与工作坊</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>巨卜扌喿辶畐 是一个什么品牌？</summary>
+          <div class="faq-body">我们是一个以汉字部件解构为核心的字形设计工作室，做定制字库、展览视觉、部件研究出版与公众工作坊，合作方主要是出版社、独立品牌与设计团队。</div>
+        </details>
+        <details class="faq-item">
+          <summary>定制一套字库大概需要多久？</summary>
+          <div class="faq-body">标题字库通常 4 到 6 周，正文字库需要 3 个月以上。第一期交付会先提供 30 个字形样本，方向确认后再进入批量制作。</div>
+        </details>
+        <details class="faq-item">
+          <summary>没有书法或设计基础，能参加部件工作坊吗？</summary>
+          <div class="faq-body">可以。第一节只做两件事：拆字与量方格。工具由工作室提供，六人小班，每位学员都能带走一个自己组出来的完整字。</div>
+        </details>
+        <details class="faq-item">
+          <summary>部件图谱与图册能用于教学或商业引用吗？</summary>
+          <div class="faq-body">图册可用于课堂教学；商业引用需要先与我们确认使用范围。所有公开的部件图谱按年份编号，可在项目页面查到出处与授权说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>你们的字库支持哪些平台与授权方式？</summary>
+          <div class="faq-body">支持桌面系统、网页字体与移动端嵌入三种格式。授权按使用场景分为展示授权、出版物授权与品牌年度授权，可按需组合。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-white" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">合作与联系</p>
+          <h2>说说你想拆的那个字</h2>
+          <p>定制字库、展览合作、工作坊预约，或者只是想聊聊某个偏旁，都可以留言。我们通常在两个工作日内回复。</p>
+          <ul>
+            <li><strong>邮箱</strong>hello@jubu-type.example.com</li>
+            <li><strong>工作室</strong>杭州市拱墅区丝织厂路 12 号 3 楼</li>
+            <li><strong>开放时间</strong>周二至周六 10:00–18:00</li>
+            <li><strong>工作坊</strong>每期 6 人，需提前两周预约</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input type="text" id="name" name="name" placeholder="请输入您的姓名或机构名称" required>
+          </div>
+          <div class="field">
+            <label for="email">联系邮箱</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          </div>
+          <div class="field">
+            <label for="topic">想聊什么</label>
+            <select id="topic" name="topic">
+              <option>定制字库</option>
+              <option>展览与视觉</option>
+              <option>部件图谱出版</option>
+              <option>工作坊预约</option>
+              <option>其他</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">具体需求</label>
+            <textarea id="message" name="message" placeholder="可以写清用途、字数规模与时间计划，方便我们更快回复。"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">发送信息</button>
+          <p class="form-note">提交后我们会在两个工作日内通过邮箱回复，不会将您的信息用于其他用途。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="top-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="巨卜扌喿辶畐 首页">
+          <span class="brand-glyph" aria-hidden="true">畐</span>
+          <span class="brand-text">巨卜扌喿辶畐</span>
+        </a>
+        <p>以部件为单位的汉字设计实践。巨卜扌喿辶畐 字形设计工作室，专注部件解构、定制字库与部件图谱研究。</p>
+      </div>
+      <nav aria-label="页脚导航">
+        <ul class="footer-nav">
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#parts">部件库</a></li>
+          <li><a href="#works">近期项目</a></li>
+          <li><a href="#method">工作方法</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="页脚辅助导航">
+        <ul class="footer-nav">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#parts">偏旁部首设计</a></li>
+          <li><a href="#works">字形文创品牌项目</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 巨卜扌喿辶畐 字形设计工作室 · 保留所有权利</span>
+      <span>汉字部件解构 · 定制字库 · 部件图谱</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('is-visible');
+    }, 2400);
+  }
+
+  /* ---------- Mobile navigation ---------- */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ▴' : '菜单 ▾';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单 ▾';
+    }
+  });
+
+  /* ---------- Parts filter ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var partCards = Array.prototype.slice.call(document.querySelectorAll('.part-card'));
+  var partsEmpty = document.getElementById('partsEmpty');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('is-active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+
+      var filter = chip.getAttribute('data-filter');
+      var shown = 0;
+      partCards.forEach(function(card){
+        var hit = (filter === 'all') || (card.getAttribute('data-cat') === filter);
+        card.hidden = !hit;
+        if(hit){ shown++; }
+      });
+      partsEmpty.hidden = shown > 0;
+    });
+  });
+
+  /* ---------- Works search ---------- */
+  var searchInput = document.getElementById('workSearch');
+  var workCards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var worksEmpty = document.getElementById('worksEmpty');
+
+  function filterWorks(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    workCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var hit = (q === '') || (text.indexOf(q) !== -1);
+      card.hidden = !hit;
+      if(hit){ shown++; }
+    });
+    worksEmpty.hidden = shown > 0;
+  }
+  searchInput.addEventListener('input', filterWorks);
+
+  /* ---------- Like buttons ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('is-active');
+      count = active ? count + 1 : count - 1;
+      btn.setAttribute('data-count', String(count));
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.querySelector('.like-count').textContent = String(count);
+      btn.querySelector('.heart').textContent = active ? '♥' : '♡';
+      showToast(active ? '已为这个项目点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- Save buttons ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('is-active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Copy page link ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e) {}
+      document.body.removeChild(ta);
+      showToast('页面链接已复制');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---------- Contact form ---------- */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    if(!name){
+      showToast('请先填写称呼');
+      document.getElementById('name').focus();
+      return;
+    }
+    if(!email || email.indexOf('@') === -1){
+      showToast('请填写有效的联系邮箱');
+      document.getElementById('email').focus();
+      return;
+    }
+    showToast('已收到你的信息，我们会在两个工作日内回复');
+    form.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking){ return; }
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('is-visible', window.scrollY > 420);
+      ticking = false;
+    });
+  }, {passive:true});
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- FAQ: keep single-open behavior friendly ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        faqItems.forEach(function(other){
+          if(other !== item){ other.open = false; }
+        });
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
